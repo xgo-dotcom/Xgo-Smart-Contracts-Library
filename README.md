@@ -47,9 +47,9 @@ so each contract compiles on its own).
 
 - **Single contract:** AUD $300–2,000 (see table above)
 - **Any 3 contracts:** AUD $1,500
-- **Suite (first 10 contracts):** **AUD $4,999 / USD $3,300** — one-off, rebrand included
-- **Full suite (all 20 core contracts):** **AUD $7,999 / USD $5,300** — one-off, rebrand included
-- **FULL LIBRARY (all 800 contracts):** **AUD $24,999 / USD $16,500** — one-off, rebrand included
+- **Suite (first 10 contracts):** **AUD $4,999 / USD $3,300** — subscription, rebrand included
+- **Full suite (all 20 core contracts):** **AUD $7,999 / USD $5,300** — subscription, rebrand included
+- **FULL LIBRARY (all 800 contracts):** **AUD $24,999 / USD $16,500** — subscription, rebrand included
 - Customisation (name, supply, fees, branding) is extra, quoted per job.
 
 Prices are guides based on typical CodeCanyon / freelance rates for
@@ -152,3 +152,15 @@ The full library index, with package links, is in `INDEX.md`.
 ## Contribute
 
 Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
+## 🎬 Promo video
+
+[Watch the 5-second Xgo promo for this package](promo.mp4)
