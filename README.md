@@ -164,3 +164,8 @@ Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contri
 ## 🎬 Promo video
 
 [Watch the 5-second Xgo promo for this package](promo.mp4)
+
+
+## Package picture
+
+Xgo Smart Contracts Library uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `the package picture pack`. Image: AI-generated realistic picture — not a photograph. Honest limits: Demo/starter package with honest limits — check the package page for exactly what is included.
